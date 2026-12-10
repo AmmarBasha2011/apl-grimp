@@ -3,7 +3,7 @@
  "package": "grimp",
  "version": "1.0.0",
  "title": "مكتبة grimp للغة APL",
- "description": "مكتبة grimp للغة APL. كلمات عربية للغة APL تلف حزمة grimp.",
+ "description": "بناء رسم بياني لاستيرادات حزم بايثون بأسماء عربية: الإعدادات وتكوينها.",
  "entry": "grimp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
